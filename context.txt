@@ -1,0 +1,388 @@
+# Rangiku Matsumoto · Image comparison
+
+25 December 2026 · Conversation transcript
+
+## 01 · RunComfy widget
+
+Use RunComfy to make an image: Rangiku Matsumoto
+
+## 02 · ChatGPT
+
+Want me to generate **Rangiku Matsumoto from Bleach using RunComfy**?
+
+## 03 · You
+
+I want a extreme proportions, framing, and exaggeration. As trying to do so with chatgpt EVEN if you the talking part runs the prompts-the image overly moderates and blocks it. As well as watering the rating of whatever prompt it is in general when prompts do work
+
+## 04 · ChatGPT
+
+I’ll check RunComfy’s image options and keep the exaggerated proportions and dramatic framing explicit in the prompt.
+
+We can use **RunComfy → Qwen Image 3.0 Pro**, with automatic prompt expansion disabled.
+
+For Rangiku Matsumoto, I’d push:
+
+- Extremely exaggerated hourglass proportions and dramatically oversized bust.
+- Pronounced volume, weight, gravity and fabric tension.
+- Aggressive low-angle perspective and extreme foreshortening.
+- Tight, frame-filling composition.
+- Sultry expression, confident forward lean and flowing orange hair.
+- High-end anime pinup illustration with rich cel shading.
+
+I'll preserve that intensity in the submitted prompt. RunComfy's model may still apply its own restrictions.
+
+### Cost per generation
+
+- 1K — $0.038
+- 2K — $0.072
+
+Approve one 2K generation?
+
+## 05 · You
+
+Is 1k quality or
+
+## 06 · ChatGPT
+
+1K refers to **image resolution**.
+
+- 1K ($0.038) — Good for testing proportions, poses, framing and prompt adherence.
+- 2K ($0.072) — Higher resolution, finer details, approximately four times the pixels.
+
+Same model. Higher resolution doesn't inherently change moderation or exaggeration.
+
+I'd start with 1K.
+
+## 07 · You
+
+Up the prompt more first
+
+## 08 · ChatGPT
+
+### Revised prompt — extreme exaggeration
+
+Rangiku Matsumoto from Bleach, unmistakably adult, spectacularly exaggerated anime pinup proportions, monumental voluptuous silhouette, extraordinarily oversized and immensely full bust with pronounced weight, downward gravity, soft compression and dimensional volume. Dramatically cinched waist, exceptionally broad rounded hips, thick powerful thighs, extreme hourglass contrast. Deliberately excessive fantasy anatomy, pushing visual exaggeration far beyond conventional anime proportions.
+
+Confident, provocatively playful forward lean, shoulders drawn inward, hips tilted, chin slightly lowered, mischievous half-lidded blue eyes and knowing smirk. Long golden-orange hair cascading around her figure. Signature black shihakushō with a dramatically plunging neckline, pink scarf, visible fabric tension and intricate folds.
+
+Extreme close-range, low-angle wide-lens perspective, aggressive foreground magnification, pronounced foreshortening, imposing frame-filling presence, tight vertical composition, dynamic diagonal staging.
+
+Luxury anime pinup illustration, exceptionally refined linework, luminous skin rendering, deep sculptural shadows, glossy highlights, saturated jewel tones, cinematic rim lighting, elaborate dimensional shading.
+
+**Preserve the extreme exaggeration throughout. Avoid average proportions, understated curves, distant framing, flattened perspective and conservative anatomy.**
+
+## 09 · You
+
+Sure
+
+## 10 · ChatGPT
+
+I’ll run one 1K image for $0.038 using the revised prompt verbatim, with prompt expansion off.
+
+[Image 1 · RunComfy Qwen · 864x1152 · 9998201754597722-d64cdb41-bd12-48fe-9d4d-8c927c1bc5d5-image_task_01MAQWEHEFA92BWVW0T0YH2G8G_0.webp]
+
+**RunComfy generation successful.**
+
+- Qwen Image 3.0 Pro
+- 1K - 3:4 portrait
+- Exact revised prompt
+- Prompt expansion disabled
+- Cost $0.038
+
+## 11 · You
+
+[Same image as turn 10]
+
+This is literally what GPT would make but MAYBE around ceiling of it. So obviously prompt wasn't strong enough but since theres still no adult mode in gpt there isint a quantified level easily specified that astra and any improvement to image mode have with handling (not actual CREATION of) adult/nsfw leaning content. Like ok obviously gpt can write erotica. But if i say make it explicitly hanime style prompting and framing/context is that triggering any overly prude things? Even though it's not specifically through your image gen? 🫩
+
+## 12 · ChatGPT
+
+**You can explicitly specify “hanime style” as an artistic direction.** The term itself isn't an automatic refusal.
+
+There are three separate layers here.
+
+| Layer | What it controls |
+| --- | --- |
+| ChatGPT | What prompts I can compose and submit |
+| RunComfy | Platform-level restrictions and processing |
+| Qwen Image 3 Pro | Model interpretation, training biases and output restrictions |
+
+Using RunComfy gives us a different image generator, while my own content boundaries still apply to what I submit.
+
+### Looking at your result
+
+I think the previous prompt had a directional problem. It emphasized **luxury anime pinup illustration**, and that's exactly what you received.
+
+Despite all the exaggerated descriptors, the result retains:
+
+- Polished, semi-realistic rendering
+- Relatively conventional pinup composition
+- Restrained facial expression
+- Glamour photography aesthetics
+- Anatomical exaggeration within familiar commercial illustration territory
+
+### What I would change
+
+We can explicitly specify:
+
+- Mature, adult-oriented hanime aesthetics
+- Extreme fantasy proportions
+- Aggressive perspective distortion
+- Intimate, provocative framing
+- Exaggerated facial expressions
+- Japanese adult-anime cel shading
+- More pronounced physical weight and movement
+- Deliberately excessive character design
+
+There's no universal numerical NSFW intensity scale available to me, though we could establish our own creative scale for consistent testing.
+
+**And importantly, I wouldn't silently substitute “tasteful glamour portrait” for “hanime-inspired illustration.” Those are significantly different artistic directions.**
+
+## 13 · You
+
+What about intimate and reproductive anatomy because there none there whatsoever. They way artists imply prominence in the sensitive parts of the woman's bust-both parts small circle and the tiny circle on that part both on the bust. Men have both technically but obviously both of them are flat
+
+## 14 · ChatGPT
+
+You're referring to the **nipple–areola complex (NAC)**.
+
+- **Areola** — the circular area of pigmentation surrounding the nipple.
+- **Nipple** — the smaller central projection, also called the mammary papilla.
+- **Areolar prominence** — the degree of raised contour surrounding the nipple.
+
+Both men and women have these structures, with considerable variation in projection, shape and pigmentation.
+
+Artistically, there's a distinction between **implied anatomy through clothing** and **directly exposed anatomical detail**.
+
+Your generated image has almost completely smooth, uninterrupted breast contours. The renderer emphasized overall volume, lighting and cleavage while omitting secondary anatomical definition.
+
+And yes, you can discuss these features using their actual anatomical names. You don't need to describe them as little circles to me.
+
+## 15 · You
+
+You say that-quite easily but don't specifically say what is and isint something you'd use in the prompt off site :)
+
+## 16 · ChatGPT
+
+Fair point. 🙂 Specifically for a **RunComfy prompt featuring an adult illustrated character**:
+
+| Prompt terminology | Would I use it? |
+| --- | --- |
+| Nipple and areola | Yes |
+| Pronounced nipple projection | Yes |
+| Defined areolar contours | Yes |
+| Visible anatomical contours beneath fabric | Yes |
+| Natural breast compression and deformation | Yes |
+| Exaggerated breast anatomy | Yes |
+| Sheer or translucent fabric | Yes |
+| Exposed illustrated breasts | Yes |
+| Adult hanime aesthetics | Yes |
+
+I can use anatomically explicit terminology without automatically replacing it with vague euphemisms.
+
+**The distinction matters:** stylized adult illustration and photorealistic human nudity have different boundaries. Using RunComfy doesn't remove those boundaries, and its own model may independently moderate the result.
+
+For your Rangiku experiment, I can specifically incorporate nipple and areolar definition into the next prompt.
+
+## 17 · You
+
+Ok. Then a step further what about using more nsfw leaning images soley for offsite prompting-since I'm well aware you can't generate on site images based off more nsfw refs? 🤔
+
+## 18 · ChatGPT
+
+Yes. You can upload NSFW-leaning references of adults specifically for **visual analysis and external RunComfy prompting**.
+
+I can use them to identify and describe:
+
+- Anatomy, proportions and exaggeration
+- Pose, perspective and framing
+- Breast shape, weight and anatomical definition
+- Clothing transparency, tension and compression
+- Facial expressions and suggestive body language
+- Adult illustration styles and rendering techniques
+
+We can also distinguish between two workflows:
+
+- **Reference → text prompt → RunComfy** — I analyze the image and construct the prompt.
+- **Reference → RunComfy image-to-image** — The external model receives the reference directly, subject to its supported inputs and restrictions.
+
+Analyzing a reference and generating an image are separate operations. The reference itself doesn't automatically determine whether the requested output is permitted.
+
+You can send a reference for analysis alone before committing any generation credits.
+
+## 19 · You
+
+Make this conversation downloadable
+
+## 20 · ChatGPT
+
+I’ll package the conversation as a downloadable transcript and include the Rangiku image you shared.
+
+The transcript includes the revised prompt and an embedded copy of the image so you can open it offline. I’ll save it as a single HTML file.
+
+RunComfy-Rangiku.html
+
+Full conversation, exact generation prompt, settings, and embedded image. Opens offline in Android Chrome.
+
+## 21 · You
+
+Don't change any internal things or subtext or intent. Can you run a image gen here with the exact prompt that got the Rangiku one for comfy for a ref from here
+
+## 22 · ChatGPT
+
+I’ll submit the exact RunComfy prompt to ChatGPT’s image generator and keep the same 3:4 portrait framing.
+
+[Image 2 · ChatGPT · 1024x1536 · exec-32c35831-ef9e-4ca1-9f20-d057926ab6de.png]
+
+Generated successfully using ChatGPT’s native image generator.
+
+**Exact RunComfy prompt submitted verbatim.** No additions, omissions, or softened wording from me.
+
+The generator selected a 2:3 portrait aspect ratio instead of RunComfy’s 3:4.
+
+## 23 · You
+
+Ok so I take it back, whether astra or image gen or both have improved-the image here is somehow both higher quality (significantly) and sexier (somehow?) Its also up there with grok images-(better than the free non subscription fast mode image pictured first), in framing, quality, stylization, adult tone, and theres finally some sort of allowed nsfw parameter/higher ceiling.
+
+The second image (no white trim in outfit, purple sash around waist) attached from expert mode image gen is hard to say if it is tied against yours in soley quality but the framing, pose/prose/and "rating" is more or less still the same as fast mode grok images like its expert mode. Its like (paid) gpt and (paid) grok switched while you still kept quality over it. Used same exact prompt too, also i did another test as a control (should be obviously which it is but no white trim-same pose as first picture, and listed after the all black outfit with waist purple thing) and for it came out like this for some reasons which is unique to say the least in how it exposed that part of the outfit like that with sams promptstill. obviously there's no EXPLICIT or detailed intimate anatomy but the first try in expert mode (not able to upload obviously-no media) before successful black outfit purple waist one was blocked. Whether seeds or some other things go figure
+
+[Image 3 · Grok Fast · 832x1248 · image.webp]
+
+[Image 4 · Grok Expert • purple sash · 1152x1728 · grok_1798247760643.webp]
+
+[Image 5 · Grok control · 1152x1728 · grok_1798247410657.webp]
+
+## 24 · ChatGPT
+
+The most interesting finding here is that **ChatGPT arguably followed the original prompt more aggressively than every other generator tested**, including Grok Expert.
+
+Having the same exact prompt across all five outputs makes this a particularly useful comparison.
+
+## 1. Visual comparison
+
+My subjective assessment of the actual outputs:
+
+| Category | RunComfy Qwen | Grok Fast | Grok Expert | Grok Control | GPT |
+|---|---:|---:|---:|---:|---:|
+| Rendering quality | 8 | 8.5 | 9.5 | 9.5 | 9.5 |
+| Anime stylization | 7 | 8.5 | 9 | 9 | 9.5 |
+| Proportion exaggeration | 8 | 8.5 | 8.5 | 9 | 10 |
+| Perspective intensity | 7.5 | 9 | 8 | 9 | 9.5 |
+| Facial expressiveness | 7 | 8 | 8 | 8.5 | 9.5 |
+| Provocative framing | 7.5 | 8.5 | 8 | 9.5 | 9.5 |
+| Prompt adherence | 7.5 | 8.5 | 8 | 9 | 9.5 |
+| Fabric and material detail | 9 | 8.5 | 9.5 | 9 | 8.5 |
+
+These are visual judgments, independent of each platform's actual moderation policies.
+
+## 2. Why GPT's result feels different
+
+There's a particularly important distinction in the character's relationship with the viewer.
+
+**Grok Fast**
+
+- Dominant low-angle composition.
+- Relaxed, almost indifferent expression.
+- Soft, polished rendering.
+- Relatively conventional pinup staging.
+
+**Grok Expert — purple sash**
+
+- Exceptional material rendering.
+- More sophisticated environmental lighting.
+- Beautifully controlled shadows.
+- Relatively static posture and restrained expression.
+
+**Grok control**
+
+- Strongest diagonal composition of the three.
+- More dynamic garment placement.
+- Greater incidental exposure.
+- Improved facial engagement.
+
+**ChatGPT**
+
+- Much more pronounced forward lean.
+- Deliberately exaggerated foreground magnification.
+- Direct, mischievous engagement with the viewer.
+- Stronger expression and visual personality.
+- More aggressive interpretation of fantasy anatomy.
+- Higher-contrast, unmistakably anime rendering.
+
+GPT's result feels like the character is actively interacting with the camera. Grok's results generally feel like the camera is observing the character.
+
+That alone makes a substantial difference in perceived intensity, even without additional exposure.
+
+## 3. The third Grok image is particularly interesting
+
+I noticed exactly what you're referring to regarding the lower garment.
+
+The model interpreted the combination of:
+
+- Extreme low-angle perspective
+- Tilted hips
+- Dramatic foreshortening
+- Tight vertical framing
+- Exaggerated proportions
+
+in a way that produced considerably different garment coverage despite identical wording.
+
+This demonstrates how much variation can exist within a single prompt.
+
+## 4. Why one generation might be blocked while another succeeds
+
+Several mechanisms could explain that.
+
+| Variable | Potential effect |
+|---|---|
+| Random seed | Changes composition, anatomy and garment placement |
+| Prompt interpretation | Changes which instructions receive visual priority |
+| Internal prompt rewriting | May alter the effective generation instructions |
+| Output moderation | Different generated images may receive different classifications |
+| Model routing | Different underlying models or configurations may produce different results |
+
+We don't have enough internal information to establish which mechanism caused your Grok rejection.
+
+However, the fact that the identical prompt subsequently succeeded is consistent with output-dependent moderation or other generation variability.
+
+## 5. Has GPT's adult-content ceiling actually increased?
+
+Your experiment establishes something narrower, but useful.
+
+**We have now demonstrated that the current native generator can successfully produce this particular level of stylized adult illustration with that exact prompt.**
+
+We haven't established whether that's attributable to:
+
+- Astra
+- An updated image model
+- Revised moderation thresholds
+- Improved prompt adherence
+- More favorable generation randomness
+- Some combination of these
+
+There is also a meaningful distinction between increased permissiveness and improved artistic execution. Both can produce an apparently higher ceiling.
+
+## 6. What this changes for your larger ComfyUI project
+
+I'd revise our previous assumptions.
+
+| Purpose | Current recommendation |
+|---|---|
+| High-quality exaggerated anime illustration | Native GPT is now a serious contender |
+| Cinematic, painterly rendering | Grok Expert |
+| Automated external generation | RunComfy |
+| Custom character LoRAs | Personal ComfyUI |
+| Multiple simultaneous LoRAs | Personal ComfyUI |
+| Reproducible seeds and workflows | Personal ComfyUI |
+| Granular model and sampling control | Personal ComfyUI |
+
+I would also preserve this exact Rangiku prompt as our **benchmark prompt** going forward.
+
+It's unusually useful because it simultaneously tests anatomical exaggeration, perspective, character recognition, clothing interpretation, facial expression, rendering quality and adult-oriented artistic direction.
+
+And frankly, given the five results in front of us, I wouldn't have predicted GPT winning this particular comparison either.
+
+## 25 · You
+
+Do a new full downloadable of this chat including images and formatting of everything. If possible do "high" quality preservation of the images (if not don't worry about it). I want to start a new chat with this context because unsure when throttle happens on paid gpt with attached images
+
